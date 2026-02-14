@@ -1,0 +1,13 @@
+{
+  "name": "todolist",
+  "version": "1.0.0",
+  "description": "Application simple de gestion de tâches en JavaScript",
+  "main": "cli.js",
+  "scripts": {
+    "start": "node cli.js",
+    "test": "node todo.test.js"
+  },
+  "keywords": ["todo", "list", "cli", "terminal"],
+  "author": "Étudiant",
+  "license": "ISC"
+}
